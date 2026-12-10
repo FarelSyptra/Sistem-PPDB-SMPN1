@@ -1,0 +1,254 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #222;
+    background: #f5f6f8;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+.topbar {
+    background: #1f3a5f;
+    color: #fff;
+    padding: 10px 0;
+}
+
+.topbar-inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.brand a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.nav a {
+    color: #dbe6f5;
+    text-decoration: none;
+    padding: 6px 10px;
+    border-radius: 4px;
+}
+
+.nav a:hover,
+.nav a.active {
+    background: #2f5487;
+    color: #fff;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+}
+
+.main-content {
+    padding: 20px 16px 40px;
+}
+
+.footer {
+    border-top: 1px solid #ddd;
+    padding: 12px 0;
+    color: #666;
+    text-align: center;
+    background: #fff;
+}
+
+h1, h2, h3 {
+    margin-top: 0;
+    color: #1f3a5f;
+}
+
+.card {
+    background: #fff;
+    border: 1px solid #dcdfe4;
+    border-radius: 4px;
+    padding: 16px;
+    margin-bottom: 16px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.stat-box {
+    background: #fff;
+    border: 1px solid #dcdfe4;
+    border-radius: 4px;
+    padding: 12px 14px;
+}
+
+.stat-box .label {
+    font-size: 12px;
+    color: #666;
+}
+
+.stat-box .value {
+    font-size: 22px;
+    font-weight: bold;
+    color: #1f3a5f;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 12px;
+}
+
+.form-group {
+    margin-bottom: 12px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 4px;
+    font-size: 13px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 7px 9px;
+    border: 1px solid #bfc6d0;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.form-inline {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: flex-end;
+    margin-bottom: 12px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 7px 14px;
+    background: #1f3a5f;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.btn:hover {
+    background: #2f5487;
+}
+
+.btn-sm {
+    padding: 4px 9px;
+    font-size: 12px;
+}
+
+.btn-secondary {
+    background: #6c757d;
+}
+
+.btn-secondary:hover {
+    background: #5a6268;
+}
+
+.btn-success {
+    background: #198754;
+}
+
+.btn-danger {
+    background: #c0392b;
+}
+
+.btn-danger:hover {
+    background: #a52e22;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 8px;
+    background: #fff;
+}
+
+table th,
+table td {
+    border: 1px solid #d4d8dd;
+    padding: 7px 9px;
+    text-align: left;
+    vertical-align: top;
+}
+
+table th {
+    background: #eef2f7;
+    font-weight: bold;
+}
+
+.badge {
+    display: inline-block;
+    padding: 2px 7px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.badge-wait { background: #fff3cd; color: #7a5a00; }
+.badge-ok { background: #d1e7dd; color: #0f5132; }
+.badge-no { background: #f8d7da; color: #842029; }
+
+.alert {
+    padding: 10px 14px;
+    border-radius: 4px;
+    margin-bottom: 14px;
+    border: 1px solid transparent;
+}
+
+.alert-success { background: #d1e7dd; border-color: #badbcc; color: #0f5132; }
+.alert-error { background: #f8d7da; border-color: #f5c2c7; color: #842029; }
+.alert-info { background: #cff4fc; border-color: #b6effb; color: #055160; }
+
+.auth-box {
+    max-width: 420px;
+    margin: 30px auto;
+}
+
+.print-header {
+    text-align: center;
+    border-bottom: 2px solid #000;
+    padding-bottom: 10px;
+    margin-bottom: 16px;
+}
+
+@media print {
+    body { background: #fff; }
+    .no-print { display: none !important; }
+    .card { border: none; padding: 0; }
+    .main-content { padding: 0; }
+}
