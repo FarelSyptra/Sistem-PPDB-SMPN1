@@ -102,7 +102,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $pekerjaan_ibu     = trim($_POST['pekerjaan_ibu'] ?? '');
         $pendidikan_ibu    = trim($_POST['pendidikan_ibu'] ?? '');
         $jalur_pendaftaran = trim($_POST['jalur_pendaftaran'] ?? '');
-        $pilihan_sekolah   = trim($_POST['pilihan_sekolah'] ?? '');
+        $pilihan_sekolah   = 'SMP Negeri 1'; // nilai tetap, tidak dapat diubah
         $prestasi          = trim($_POST['prestasi'] ?? '');
         $kebutuhan_khusus  = trim($_POST['kebutuhan_khusus'] ?? '');
 
@@ -367,7 +367,7 @@ require __DIR__ . '/includes/header.php';
                 </div>
                 <div class="form-group">
                     <label>Pilihan Sekolah *</label>
-                    <input type="text" name="pilihan_sekolah" maxlength="50" value="<?= e($_POST['pilihan_sekolah'] ?? 'SMP Negeri 1') ?>" required>
+                    <input type="text" name="pilihan_sekolah" maxlength="50" value="SMP Negeri 1" readonly>
                 </div>
                 <div class="form-group">
                     <label>Prestasi (opsional)</label>

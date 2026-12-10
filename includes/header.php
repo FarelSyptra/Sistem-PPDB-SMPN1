@@ -30,6 +30,8 @@ $current_page = basename($_SERVER['PHP_SELF']);
                     <a href="nilai.php" class="<?= $current_page === 'nilai.php' ? 'active' : '' ?>">Nilai Ujian</a>
                     <a href="seleksi.php" class="<?= $current_page === 'seleksi.php' ? 'active' : '' ?>">Seleksi</a>
                     <a href="laporan.php" class="<?= in_array($current_page, ['laporan.php', 'laporan_cetak.php'], true) ? 'active' : '' ?>">Laporan</a>
+                    <a href="sekolah.php" class="<?= $current_page === 'sekolah.php' ? 'active' : '' ?>">Sekolah Asal</a>
+                    <a href="pengguna.php" class="<?= $current_page === 'pengguna.php' ? 'active' : '' ?>">Kelola Pengguna</a>
                 <?php elseif ($user['level'] === 'Pimpinan'): ?>
                     <a href="hasil_seleksi.php" class="<?= $current_page === 'hasil_seleksi.php' ? 'active' : '' ?>">Hasil Seleksi</a>
                     <a href="laporan.php" class="<?= in_array($current_page, ['laporan.php', 'laporan_cetak.php'], true) ? 'active' : '' ?>">Laporan</a>

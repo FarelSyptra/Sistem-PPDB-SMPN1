@@ -13,8 +13,8 @@ if ($isPanitia && $_SERVER['REQUEST_METHOD'] === 'POST') {
     $jenis_laporan     = trim($_POST['jenis_laporan'] ?? '');
     $nomor_laporan     = trim($_POST['nomor_laporan'] ?? '');
     $tanggal_laporan   = trim($_POST['tanggal_laporan'] ?? date('Y-m-d'));
-    $dibuat_oleh       = trim($_POST['dibuat_oleh'] ?? 'Panitia PPDB');
-    $diserahkan_kepada = trim($_POST['diserahkan_kepada'] ?? 'Pimpinan');
+    $dibuat_oleh       = 'Panitia PPDB'; // nilai tetap, tidak dapat diubah
+    $diserahkan_kepada = 'Pimpinan'; // nilai tetap, tidak dapat diubah
 
     if ($kode_laporan === '' || $jenis_laporan === '' || $nomor_laporan === '' || $tanggal_laporan === '' || $dibuat_oleh === '' || $diserahkan_kepada === '') {
         $errors[] = 'Semua kolom laporan wajib diisi.';
@@ -96,11 +96,11 @@ require __DIR__ . '/includes/header.php';
                 </div>
                 <div class="form-group">
                     <label>Dibuat Oleh</label>
-                    <input type="text" name="dibuat_oleh" maxlength="50" value="<?= e($_POST['dibuat_oleh'] ?? 'Panitia PPDB') ?>" required>
+                    <input type="text" name="dibuat_oleh" maxlength="50" value="Panitia PPDB" readonly>
                 </div>
                 <div class="form-group">
                     <label>Diserahkan Kepada</label>
-                    <input type="text" name="diserahkan_kepada" maxlength="50" value="<?= e($_POST['diserahkan_kepada'] ?? 'Pimpinan') ?>" required>
+                    <input type="text" name="diserahkan_kepada" maxlength="50" value="Pimpinan" readonly>
                 </div>
             </div>
             <button type="submit" class="btn">Simpan &amp; Terbitkan Laporan</button>
