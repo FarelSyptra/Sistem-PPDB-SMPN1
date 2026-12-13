@@ -45,30 +45,50 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 $page_title = 'Registrasi Akun';
 require __DIR__ . '/includes/header.php';
 ?>
-<div class="auth-box card">
-    <h2>Registrasi Akun Calon Siswa</h2>
-    <?php if ($error !== ''): ?>
-        <div class="alert alert-error"><?= e($error) ?></div>
-    <?php endif; ?>
-    <form method="post" action="register.php">
-        <div class="form-group">
-            <label for="nama_lengkap">Nama Lengkap</label>
-            <input type="text" id="nama_lengkap" name="nama_lengkap" maxlength="70" value="<?= e($nama_lengkap) ?>" required>
+<div class="login-layout register-layout">
+    <section class="login-showcase" aria-label="Informasi Registrasi PPDB">
+        <div class="showcase-content">
+            <img class="tut-wuri-logo" src="assets/Logo-Tut-Wuri-Handayani-PNG-Warna.png" alt="Logo Tut Wuri Handayani">
+            <span class="showcase-kicker">Penerimaan Peserta Didik Baru</span>
+            <h1>Mulai perjalanan pendidikan Anda dari sini.</h1>
+            <p>Buat akun calon siswa untuk mengisi formulir pendaftaran dan mengikuti seluruh tahapan PPDB secara online.</p>
+            <div class="showcase-points">
+                <span>Akun pribadi</span>
+                <span>Data aman</span>
+                <span>Registrasi cepat</span>
+            </div>
         </div>
-        <div class="form-group">
-            <label for="username">Username</label>
-            <input type="text" id="username" name="username" maxlength="50" value="<?= e($username) ?>" required>
+    </section>
+
+    <section class="login-panel" aria-labelledby="register-title">
+        <div class="login-panel-content">
+            <span class="login-eyebrow">Buat akun baru</span>
+            <h2 id="register-title">Registrasi Calon Siswa</h2>
+            <p class="login-intro">Lengkapi data berikut untuk membuat akun pendaftaran.</p>
+            <?php if ($error !== ''): ?>
+                <div class="alert alert-error"><?= e($error) ?></div>
+            <?php endif; ?>
+            <form method="post" action="register.php">
+                <div class="form-group">
+                    <label for="nama_lengkap">Nama Lengkap</label>
+                    <input type="text" id="nama_lengkap" name="nama_lengkap" maxlength="70" value="<?= e($nama_lengkap) ?>" required>
+                </div>
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" name="username" maxlength="50" value="<?= e($username) ?>" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" minlength="6" required>
+                </div>
+                <div class="form-group">
+                    <label for="konfirmasi_password">Konfirmasi Password</label>
+                    <input type="password" id="konfirmasi_password" name="konfirmasi_password" minlength="6" required>
+                </div>
+                <button type="submit" class="btn">Daftar</button>
+                <a href="login.php" class="btn btn-secondary">Kembali ke Login</a>
+            </form>
         </div>
-        <div class="form-group">
-            <label for="password">Password</label>
-            <input type="password" id="password" name="password" minlength="6" required>
-        </div>
-        <div class="form-group">
-            <label for="konfirmasi_password">Konfirmasi Password</label>
-            <input type="password" id="konfirmasi_password" name="konfirmasi_password" minlength="6" required>
-        </div>
-        <button type="submit" class="btn">Daftar</button>
-        <a href="login.php" class="btn btn-secondary">Kembali ke Login</a>
-    </form>
+    </section>
 </div>
 <?php require __DIR__ . '/includes/footer.php'; ?>

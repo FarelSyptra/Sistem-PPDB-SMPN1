@@ -11,7 +11,7 @@ require __DIR__ . '/includes/header.php';
 ?>
 
 <h2>Beranda <?= e($user['level']) ?></h2>
-<p>Selamat datang, <strong><?= e($user['nama_lengkap']) ?> !</strong></p>
+<p>Selamat datang, <strong><?= e($user['nama_lengkap']) ?>!</strong></p>
 
 <?php if ($user['level'] === 'Calon Siswa'): ?>
     <?php
