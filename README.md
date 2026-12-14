@@ -83,7 +83,7 @@ ppdb/
 ├── assets/             # Stylesheet dan aset visual
 ├── config/             # Konfigurasi koneksi database
 ├── includes/           # Autentikasi serta template header/footer
-├── uploads/            # Berkas persyaratan pendaftar (diabaikan Git)
+├── uploads/            # Berkas persyaratan pendaftar
 ├── login.php           # Halaman autentikasi
 ├── register.php        # Registrasi calon siswa
 ├── pendaftaran.php     # Formulir dan unggah pendaftaran
@@ -98,8 +98,7 @@ ppdb/
 - Password pengguna disimpan menggunakan `password_hash()` dan diverifikasi menggunakan `password_verify()`.
 - Akses halaman dibatasi dengan pemeriksaan sesi dan peran pengguna.
 - Validasi server-side tetap digunakan untuk data pendaftaran dan unggahan berkas.
-- Folder `uploads/` tidak disertakan ke Git untuk menjaga dokumen pendaftar.
 
 ## Lisensi
 
-Proyek ini dibuat untuk kebutuhan pengelolaan PPDB. Silakan sesuaikan lisensi dan informasi institusi sebelum digunakan atau didistribusikan secara publik.
+Proyek ini dibuat untuk tugas ANALISA & PERANCANGAN SISTEM INFORMASI untuk kebutuhan pengelolaan PPDB. Silakan sesuaikan lisensi dan informasi institusi sebelum digunakan atau didistribusikan secara publik.
